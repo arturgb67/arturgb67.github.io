@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ARTURGB67 Projects</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: white;
+    background: url('https://i.pinimg.com/originals/3e/e1/e0/3ee1e034913bc70666e98e06fe47dcff.jpg') center/cover no-repeat fixed;
+}
+
+.overlay {
+    background: rgba(0,0,0,0.7);
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.header h1 {
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.header p {
+    margin-top: 15px;
+    font-size: 18px;
+    opacity: 0.8;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+    gap: 25px;
+}
+
+.card {
+    background: rgba(255,255,255,0.08);
+    border-radius: 20px;
+    padding: 25px;
+    backdrop-filter: blur(15px);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card h2 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 15px;
+    opacity: 0.8;
+    line-height: 1.5;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 20px;
+    border-radius: 10px;
+    background: linear-gradient(45deg,#0078D7,#00A2FF);
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+footer {
+    margin-top: 80px;
+    text-align: center;
+    font-size: 14px;
+    opacity: 0.7;
+}
+
+footer a {
+    color: #00A2FF;
+    text-decoration: none;
+}
+
+@media (max-width:600px){
+    .header h1 {
+        font-size: 32px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+<div class="container">
+
+<div class="header">
+<h1>ARTURGB67 Projects</h1>
+<p>Modern Windows simulators with realistic UI and smooth experience across desktop and mobile platforms.</p>
+</div>
+
+<div class="grid">
+
+<div class="card">
+<h2>Windows 8.1 Simulator (Russian)</h2>
+<p>
+A fully interactive simulation of Windows 8.1 in Russian. Experience the classic tile-based interface, smooth navigation, and authentic system design recreated in your browser.
+</p>
+<a class="btn" href="https://arturgb67.github.io/windows8.1.github.io/" target="_blank">Open Project</a>
+</div>
+
+<div class="card">
+<h2>Windows 11 Simu Mobile</h2>
+<p>
+A mobile-first version of Windows 11. Designed for smartphones with responsive layout, touch-friendly UI, and modern design elements inspired by the latest Microsoft systems.
+</p>
+<a class="btn" href="https://arturgb67.github.io/windows11-mobile" target="_blank">Open Project</a>
+</div>
+
+<div class="card">
+<h2>Windows 11 Simu Desktop</h2>
+<p>
+A desktop-oriented Windows 11 simulation with realistic interface, smooth transitions, and a clean modern look. Optimized for a full PC experience directly in your browser.
+</p>
+<a class="btn" href="https://arturgb67.github.io/windows11-desktop" target="_blank">Open Project</a>
+</div>
+
+</div>
+
+<div style="margin-top:80px; text-align:center;">
+  <h2 style="font-size:38px; font-weight:700;">Create & Publish Your Own Website</h2>
+  <p style="margin-top:15px; font-size:18px; opacity:0.8;">
+    Learn how to publish your own website using GitHub Pages in a few simple steps.
+  </p>
+</div>
+
+<div class="grid" style="margin-top:40px;">
+
+  <div class="card">
+    <h2>Step 1 — Create GitHub Account</h2>
+    <p>Create a free account on GitHub to host your website files.</p>
+    <img src="https://docs.github.com/assets/cb-345/images/help/settings/userbar-account-settings.png" style="width:100%; border-radius:10px; margin-top:15px;">
+  </div>
+
+  <div class="card">
+    <h2>Step 2 — Create Repository</h2>
+    <p>Create a new repository and name it like: username.github.io</p>
+    <img src="https://docs.github.com/assets/cb-11425/images/help/repository/repo-create.png" style="width:100%; border-radius:10px; margin-top:15px;">
+  </div>
+
+  <div class="card">
+    <h2>Step 3 — Upload Files</h2>
+    <p>Upload your HTML file into the repository using the upload button.</p>
+    <img src="https://docs.github.com/assets/cb-20363/images/help/repository/upload-files-button.png" style="width:100%; border-radius:10px; margin-top:15px;">
+  </div>
+
+  <div class="card">
+    <h2>Step 4 — Enable GitHub Pages</h2>
+    <p>Go to Settings → Pages → Select branch "main" and save.</p>
+    <img src="https://docs.github.com/assets/cb-22257/images/help/pages/publishing-source-drop-down.png" style="width:100%; border-radius:10px; margin-top:15px;">
+  </div>
+
+  <div class="card">
+    <h2>Step 5 — Your Website is Live</h2>
+    <p>Your site will be available at: https://yourname.github.io</p>
+    <img src="https://github.githubassets.com/images/modules/site/pages/pages-hero.png" style="width:100%; border-radius:10px; margin-top:15px;">
+  </div>
+
+</div>
+
+<footer>
+<p>Follow updates on <a href="https://www.tiktok.com" target="_blank">TikTok</a></p>
+</footer>
+
+</div>
+</div>
+
+</body>
+</html>
